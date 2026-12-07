@@ -1,43 +1,74 @@
 
-# AWS Cloud Fundamentals ☁️
+# AWS Cloud Fundamentals
 
-## 1. What is Cloud Computing?
+## Chapter 1: Cloud Computing Fundamentals
 
-Cloud computing is the delivery of computing services such as servers, storage, databases and networking over the internet.
+1. What is Cloud Computing?
 
-Instead of purchasing and maintaining physical servers, we can use cloud providers like AWS.
+Cloud computing is the delivery of computing resources such as servers, storage, databases and networking over the internet.
 
-## 2. Types of Cloud Services
+Instead of maintaining physical servers, we can use cloud providers like AWS.
 
-### IaaS (Infrastructure as a Service)
-Provides virtual machines, storage and networking.
+2. Cloud Service Models
 
-Example: AWS EC2.
+Model	Meaning	AWS / Other Example
+IaaS	Infrastructure as a Service	Amazon EC2
+PaaS	Platform as a Service	AWS Elastic Beanstalk
+SaaS	Software as a Service	Gmail
 
-### PaaS (Platform as a Service)
-Provides an environment to build and deploy applications without managing all the underlying infrastructure.
+3. AWS Global Infrastructure
 
-### SaaS (Software as a Service)
-Provides ready-to-use software over the internet.
+* Region: A geographical area where AWS has infrastructure.
+* Availability Zone (AZ): An isolated location within an AWS Region.
+* Multiple AZs help improve application availability and resilience.
 
-Example: Gmail.
+Example:
 
-## 3. What is AWS?
+* Mumbai: ap-south-1
+* Singapore: ap-southeast-1
 
-Amazon Web Services is a cloud computing platform offering services for compute, storage, databases, networking and more.
+4. Scalability
 
-## 4. Important AWS Concepts
+Scalability is the ability of an application to handle increased workload.
 
-- Region: A geographical area where AWS operates.
-- Availability Zone: An isolated location within an AWS Region.
-- Scalability: Ability to handle increased workloads.
-- High Availability: Keeping applications accessible despite failures.
+Two types:
 
-## 5. My Learning Takeaway
+* Vertical Scaling: Increasing the capacity of an existing server.
+* Horizontal Scaling: Adding more servers to handle increased traffic.
 
-AWS allows developers to deploy applications without owning physical infrastructure.
+5. High Availability
 
-## Resources
+High availability means designing an application to remain accessible even when some infrastructure components fail.
 
-- https://aws.amazon.com/what-is-cloud-computing/
-- https://aws.amazon.com/about-aws/global-infrastructure/
+Deploying resources across multiple Availability Zones can help achieve this.
+
+6. Practical Java Backend Example
+
+Imagine deploying a Spring Boot application on AWS:
+
+* EC2: Hosts the Spring Boot application.
+* Load Balancer: Distributes incoming traffic.
+* Auto Scaling: Automatically adjusts the number of EC2 instances.
+* Multiple AZs: Help improve availability.
+
+7. Key Takeaways
+
+* Understand the basics of cloud computing.
+* Know the difference between IaaS, PaaS and SaaS.
+* Understand AWS Regions and Availability Zones.
+* Know vertical and horizontal scaling.
+* Understand scalability and high availability.
+
+Learning Status
+
+* [x]	Cloud Computing Fundamentals
+* [ ]	AWS IAM
+* [ ]	Amazon EC2
+* [ ]	Amazon S3
+* [ ]	Amazon RDS
+
+Learning Resources
+
+* AWS Skill Builder
+* AWS Official YouTube Channel
+* AWS Documentation
